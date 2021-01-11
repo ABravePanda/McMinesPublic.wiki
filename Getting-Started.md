@@ -27,6 +27,10 @@ _Figure 2 - Tab Completer_
 
 ![Figure 2 - Tab Completer](https://i.imgur.com/g7HM1bM.png)
 
+If we wanted the mine to reset when 75% of the mine has been mined, when can enable this option by using the command ``/mine option [mine name] Reset-When-%-Empty 75``, or, if you only want a timed reset, you can just disable this feature by doing the command ``/mine option [mine name] Reset-When-%-Empty 0``.
+
+Each mine also supports "children" or "submines". To attach a child mine to your mine, you will need to execute the command ``/mine option [mine name] child [child mine name]``. This will then set that mine as a child. A child mine simply resets when the parent mine resets.
+
 ### Adding Holograms
 
 If you are using [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays), you will have access to using holograms. We first need to enable them using commands. ``/mine option [mine name] holograms-enabled true``. This enables the hologram option. Next we can add our first hologram. We can create a hologram using the command ``/mine hologram [mine name] [hologram name]``. Hologram names **must not** contain spaces. This will create an empty hologram at our location. Don't worry too much about the location now, as we can change that later! Now, lets add a line to our hologram using ``/mine hologram [mine name] addline [hologram name] [line]``. The value of [line] can be anything you would like. It even can contain some placeholders! See [Using Hologram Placeholders](https://github.com/ABravePanda/MCMinesPublic/wiki/Getting-Started#using-hologram-placeholders) to use those. If for whatever reason you want to edit the line you just made, use the command ``/mine hologram [mine name] setline [hologram name] [line#] [line]``. The line numbers start at 0 and go from the top down. To remove a line from your hologram, we actually just use the same command, but in a different way. ``/mine hologram [mine name] setline [hologram name] [line#] null``. Using the "null" keyword acts as a delete button. Finally to delete a hologram, just use the command ``/mine holograms [mine name] delete [hologram name]``. 
