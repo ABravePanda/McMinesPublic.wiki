@@ -31,29 +31,32 @@
 
 ## Commands & Permissions
 * /mine
-* _mcmines.command.mine.*_
+* _mcmine.command.mine.*_
 * /mine create [name] 
-* _mcmines.command.mine.create_
+* _mcmine.command.mine.create_
 * /mine delete [name]
-* _mcmines.command.mine.delete_
+* _mcmine.command.mine.delete_
 * /mine add [name] [material] [chance] 
-* _mcmines.command.mine.add_
+* _mcmine.command.mine.add_
 * /mine remove [name] [material] 
-* _mcmines.command.mine.remove_
+* _mcmine.command.mine.remove_
 * /mine rename [old name] [new name]
-* _mcmines.command.mine.rename_
+* _mcmine.command.mine.rename_
 * /mine reset [name]
-* _mcmines.command.mine.reset_
+* _mcmine.command.mine.reset_
 * /mine option [name] [option] [value]
-* _mcmines.command.mine.option_
+* _mcmine.command.mine.option_
 * /mine warp [name]
-* _mcmines.command.warp.MINENAME_
-* _mcmines.command.warp.*_
+* _mcmine.command.warp.MINENAME_
+* _mcmine.command.warp.*_
 * /mine reload
-* _mcmines.command.mine.reload_
+* _mcmine.command.mine.reload_
 * /mine version
-* _mcmines.command.mine.version_
+* _mcmine.command.mine.version_
 * /mine info [name]
-* _mcmines.command.mine.info_
+* _mcmine.command.mine.info_
 * /mine hologram [name] [hologram] [command] [value]
-* _mcmines.command.mine.hologram_
+* _mcmine.command.mine.hologram_
+*
+* _mcmine.interact.MINENAME_
+* _mcmine.interact.*_
